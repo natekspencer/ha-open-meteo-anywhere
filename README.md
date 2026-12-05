@@ -27,7 +27,7 @@ Based on the core [Open-Meteo integration](https://www.home-assistant.io/integra
 3. Select **Install**
 4. Restart Home Assistant if prompted
 
-> ℹ️ On Home Assistant versions before 2026.11, add this repository as a custom repository in [HACS](https://hacs.xyz/) and download it from there. The badge above only works on 2026.11 or later.
+> ℹ️ Requires Home Assistant 2026.11 or later.
 
 ### Manual
 
@@ -53,8 +53,8 @@ This integration used to replace the core Open-Meteo integration using the `open
    - Any customizations of the old devices and entities, such as areas, labels, names and icons, as these don't carry over
 3. Delete your Open-Meteo entries in [Settings > Devices & services](https://my.home-assistant.io/redirect/integrations/)
 4. Install Open-Meteo Anywhere:
-   - **Marketplace:** remove the integration and its custom repository, then add the repository again and install **Open-Meteo Anywhere** using the [Marketplace installation steps](#marketplace-recommended)
-   - **Manual:** copy the new folder using the [manual installation steps](#manual)
+   - **Marketplace:** remove the integration and its custom repository, then add the repository again and install **Open-Meteo Anywhere** using the [Marketplace installation steps](https://github.com/natekspencer/ha-open-meteo-anywhere#marketplace-recommended)
+   - **Manual:** copy the new folder using the [manual installation steps](https://github.com/natekspencer/ha-open-meteo-anywhere#manual)
 5. If the old `custom_components/open_meteo` folder is still there, delete it, as it would keep overriding the core integration
 6. Restart Home Assistant
 7. Add your locations again using **Open-Meteo Anywhere**, and set any custom update intervals again
