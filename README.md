@@ -5,29 +5,29 @@
 # Open-Meteo Anywhere Home Assistant integration for zones and device trackers
 
 [![Release](https://img.shields.io/github/v/release/natekspencer/ha-open-meteo-anywhere?style=for-the-badge)](https://github.com/natekspencer/ha-open-meteo-anywhere/releases)
-[![HACS Badge](https://img.shields.io/badge/HACS-custom-41BDF5.svg?style=for-the-badge)](https://github.com/hacs/integration)
+[![Marketplace Badge](https://img.shields.io/badge/Marketplace-custom-41BDF5.svg?style=for-the-badge)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=natekspencer&repository=ha-open-meteo-anywhere&category=integration)
 [![Buy Me A Coffee/Beer](https://img.shields.io/badge/Buy_Me_A_☕/🍺-F16061?style=for-the-badge&logo=ko-fi&logoColor=white&labelColor=grey)](https://ko-fi.com/natekspencer)
 [![Sponsor on GitHub](https://img.shields.io/badge/Sponsor_💜-6f42c1?style=for-the-badge&logo=github&logoColor=white&labelColor=grey)](https://github.com/sponsors/natekspencer)
 
 ![Downloads](https://img.shields.io/github/downloads/natekspencer/ha-open-meteo-anywhere/total?style=flat-square)
 ![Latest Downloads](https://img.shields.io/github/downloads/natekspencer/ha-open-meteo-anywhere/latest/total?style=flat-square)
 
-Based on the core [Open-Meteo integration](https://www.home-assistant.io/integrations/open_meteo/), with weather forecasts for both zones and device trackers with geolocation data in Home Assistant, installed through [HACS](https://hacs.xyz/docs/setup/download). It can run alongside the core integration.
+Based on the core [Open-Meteo integration](https://www.home-assistant.io/integrations/open_meteo/), with weather forecasts for both zones and device trackers with geolocation data in Home Assistant, installed through the Home Assistant Marketplace. It can run alongside the core integration.
+
+<!-- ha-marketplace:exclude-start -->
 
 ## ⬇️ Installation
 
-### HACS (Recommended)
+### Marketplace (Recommended)
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=natekspencer&repository=ha-open-meteo-anywhere&category=integration)
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=natekspencer&repository=ha-open-meteo-anywhere&category=integration)
 
-1. Use the **My Home Assistant** badge above, or from within Home Assistant, click on **HACS**
-2. Click the vertical ellipsis (⋮) → **Custom repositories**
-3. Enter `natekspencer/ha-open-meteo-anywhere` in the _Repository_ field and select `Integration` in the _Type_ dropdown
-4. Click **ADD**
-5. Close the _Custom repositories_ window
-6. Search for `Open-Meteo Anywhere` and click on the appropriate repository
-7. Click **DOWNLOAD**
-8. Restart Home Assistant
+1. Use the **My Home Assistant** badge above and confirm adding `natekspencer/ha-open-meteo-anywhere` as a custom repository
+2. Search for `Open-Meteo Anywhere` in **Settings** > **Marketplace** and select it
+3. Select **Install**
+4. Restart Home Assistant if prompted
+
+> ℹ️ On Home Assistant versions before 2026.11, add this repository as a custom repository in [HACS](https://hacs.xyz/) and download it from there. The badge above only works on 2026.11 or later.
 
 ### Manual
 
@@ -37,7 +37,9 @@ If you prefer manual installation:
 2. Copy the `custom_components/open_meteo_anywhere` folder to your Home Assistant `custom_components` directory
 3. Restart Home Assistant
 
-> ⚠️ Manual installation will not provide automatic update notifications. HACS installation is recommended unless you have a specific need.
+> ⚠️ Manual installation will not provide automatic update notifications. Marketplace installation is recommended unless you have a specific need.
+
+<!-- ha-marketplace:exclude-end -->
 
 ## ⬆️ Upgrading from the `open_meteo` domain
 
@@ -51,7 +53,7 @@ This integration used to replace the core Open-Meteo integration using the `open
    - Any customizations of the old devices and entities, such as areas, labels, names and icons, as these don't carry over
 3. Delete your Open-Meteo entries in [Settings > Devices & services](https://my.home-assistant.io/redirect/integrations/)
 4. Install Open-Meteo Anywhere:
-   - **HACS:** remove the integration and its custom repository, then add the repository again and download **Open-Meteo Anywhere** using the [HACS installation steps](#hacs-recommended)
+   - **Marketplace:** remove the integration and its custom repository, then add the repository again and install **Open-Meteo Anywhere** using the [Marketplace installation steps](#marketplace-recommended)
    - **Manual:** copy the new folder using the [manual installation steps](#manual)
 5. If the old `custom_components/open_meteo` folder is still there, delete it, as it would keep overriding the core integration
 6. Restart Home Assistant
